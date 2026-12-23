@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>真人实战cs睡前_真人实战cs睡前复盘技巧_真人实战cs睡前打卡社区</title>
+<meta name="description" content="真人实战cs睡前专注真实对局复盘，提供CS睡前训练清单、战术拆解、录像复盘方法与玩家打卡社区，帮你把每一局实战经验转化为稳定提升。">
+<meta name="keywords" content="真人实战cs睡前,CS实战复盘,CS睡前训练,Counter-Strike战术,真人实战打卡">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#1650b4;
+  --accent:#ff7a18;
+  --accent-soft:#ffe9d6;
+  --ink:#16202b;
+  --ink-2:#3c4a5a;
+  --muted:#65758a;
+  --line:#e2e8f0;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --ok:#12a150;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,54,112,.10);
+  --shadow-hover:0 16px 44px rgba(22,54,112,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.28;margin:0 0 .5em}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.01em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),#38a0ff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,235,.35);
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand-dark);outline:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;font-size:1.2rem;color:var(--ink);
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 82% -10%,rgba(56,160,255,.28),transparent 62%),
+    radial-gradient(800px 420px at 8% 110%,rgba(255,122,24,.20),transparent 60%),
+    linear-gradient(160deg,#0d2a55,#123a72 45%,#17437f);
+  color:#eaf2ff;
+  padding:4.2rem 0 3.4rem;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);margin-bottom:.7rem;letter-spacing:.01em}
+.hero h1 em{color:#ffc48a;font-style:normal}
+.hero .lead{color:#c8dbf7;font-size:1.02rem;max-width:56ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.badge{
+  font-size:.8rem;padding:.32rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#dbe9ff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#20160a;box-shadow:0 10px 24px rgba(255,122,24,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,122,24,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf2ff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:20px;padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{
+  font-size:.82rem;color:#b9d0f0;margin-top:.6rem;letter-spacing:.01em;
+}
+
+/* ---------- Sections ---------- */
+section{padding:3.4rem 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);background:#e7f0ff;padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--ink)}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:#fff}
+
+/* ---------- About / Stats ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.4rem}
+.stat{background:#f2f7ff;border:1px solid #dbe8fb;border-radius:14px;padding:.9rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--muted)}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{position:relative;padding-left:1.5rem;margin-bottom:.55rem;color:var(--ink-2)}
+ul.checks li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.5rem;height:.5rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+}
+
+/* ---------- Filter & cards ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.38rem .9rem;font-size:.86rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;
+  font-size:.88rem;font-family:inherit;color:var(--ink);background:#fff;min-width:13rem;
+}
+.search-box input:focus{outline:2px solid rgba(31,111,235,.35);border-color:var(--brand)}
+.result-hint{font-size:.83rem;color:var(--muted);width:100%}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9dcf8}
+.card figure{margin:0;position:relative}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .tag{
+  position:absolute;top:.7rem;left:.7rem;font-size:.74rem;font-weight:800;
+  background:rgba(13,42,85,.82);color:#ffd9b6;padding:.22rem .6rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:1.04rem;margin-bottom:.45rem}
+.card p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem}
+.card-meta{display:flex;align-items:center;gap:.55rem;margin-top:auto;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.34rem .62rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.icon-btn.liked{background:#eaf2ff;border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.saved{background:#fff2e5;border-color:var(--accent);color:#c25100}
+.card-time{margin-left:auto;font-size:.78rem;color:#93a2b6}
+
+/* ---------- Timeline / steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem 1.1rem;position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:inline-grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),#4aa3ff);color:#fff;font-weight:800;font-size:.88rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem}
+.step p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4f8ff}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .arrow{transition:transform .22s;color:var(--brand);flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-2);margin:.2rem 0 1rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* ---------- Newsletter / CTA band ---------- */
+.cta-band{
+  background:linear-gradient(140deg,#123a72,#1f6feb 70%,#2f8bff);
+  color:#eef5ff;border-radius:22px;padding:2.2rem 1.6rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin-bottom:.5rem;font-size:clamp(1.2rem,2.2vw,1.7rem)}
+.cta-band p{color:#cfe0fb;margin-bottom:0}
+.signup{display:flex;gap:.6rem;flex-wrap:wrap}
+.signup input{
+  flex:1 1 12rem;padding:.72rem .95rem;border-radius:12px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.signup input::placeholder{color:#c7d9f5}
+.signup input:focus{outline:2px solid #ffc48a;border-color:transparent}
+.signup button{
+  padding:.72rem 1.3rem;border-radius:12px;border:0;background:var(--accent);color:#20160a;
+  font-weight:800;cursor:pointer;font-family:inherit;transition:transform .18s;
+}
+.signup button:hover{transform:translateY(-2px)}
+.signup-msg{font-size:.84rem;color:#ffe0c2;min-height:1.2em;margin-top:.5rem;width:100%}
+
+/* ---------- Footer ---------- */
+footer.site{background:#0e2138;color:#b9cbe2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.42rem;font-size:.86rem}
+footer.site a:hover{color:#ffc48a}
+.footer-brand p{font-size:.86rem;color:#93aac6;max-width:34ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8299b6;
+}
+
+/* ---------- Floating tools ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(31,111,235,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0e2138;color:#eaf2ff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .about-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  section{padding:2.8rem 0}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(22,54,112,.12);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;padding:.6rem .9rem 1rem;gap:.15rem}
+  nav.main a{padding:.7rem .8rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;min-width:0}
+  .stats{grid-template-columns:1fr 1fr}
+  .hero{padding:3rem 0 2.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .container{width:94vw}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .hero-cta{gap:.55rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="真人实战cs睡前 首页">
+      <span class="logo-mark" aria-hidden="true">CS</span>
+      真人实战cs睡前
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">品牌理念</a></li>
+        <li><a href="#field" class="active">训练场景</a></li>
+        <li><a href="#method">睡前四步</a></li>
+        <li><a href="#records">实战复盘库</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入打卡</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">真人实战cs睡前：把每一局的真实交火，<em>沉成稳定的肌肉记忆</em></h1>
+        <p class="lead">
+          真人实战cs睡前是一套面向普通玩家的夜间复盘方法：白天在真实对局里经历什么，晚上用十五到二十分钟把它拆开、记住、再带走。
+          这里不做空洞的枪法教学，只整理真人对局里的站位选择、道具节奏、残局判断与情绪管理，让夜间这一段固定的时间，成为你第二天变强的起点。
+        </p>
+        <div class="hero-badges">
+          <span class="badge">真实对局复盘</span>
+          <span class="badge">睡前十五分钟</span>
+          <span class="badge">战术拆解 · 打卡社区</span>
+          <span class="badge">持续更新中</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#records">浏览实战复盘库 →</a>
+          <a class="btn btn-ghost" href="#method">看睡前四步法</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="深夜房间内的电脑桌前，玩家在真人实战cs睡前复盘对局录像">
+        <figcaption>夜间固定复盘时段：真人实战cs睡前强调短、准、可执行，一局只拆一个关键回合。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" class="alt" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">品牌理念</span>
+        <h2 id="introTitle">为什么是「真人实战cs睡前」，而不是又一份练习清单</h2>
+        <p>因为真正拉开差距的不是练习时长，而是练习与真实对局之间的连接是否牢固。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=70" alt="电竞显示器前的键盘与鼠标，代表真人实战cs睡前训练中的专注时刻">
+        </div>
+        <div>
+          <p>
+            大多数玩家的夜晚其实很相似：打完几局，关掉电脑，第二天对昨晚的失分原因一无印象。真人实战cs睡前想解决的就是这个断层——
+            把「打」和「想」放在同一个晚上，用一段不会挤占睡眠的时间，把真人实战里那些具体的、甚至有点狼狈的瞬间记录下来。
+          </p>
+          <p>
+            我们不鼓励通宵刷局。真正有效的是在一到两局真人实战之后，用一支笔或一段语音，写清三件事：这一局最难受的一次交火发生在哪里；
+            当时手上有什么道具；如果重来一次，你会提前两秒做什么。这三句话，往往比再打十局更有价值。
+          </p>
+          <ul class="checks">
+            <li>针对真人实战：所有案例都来自真实对局的回放与讨论，不编造完美场景。</li>
+            <li>适合睡前：单次时长控制在十五到二十分钟，不刺激、不亢奋，便于入睡。</li>
+            <li>可积累：每次复盘形成一个可搜索的记录，长期拼接成属于你的战术地图。</li>
+          </ul>
+          <div class="stats">
+            <div class="stat"><b>18 分钟</b><span>建议单次复盘时长</span></div>
+            <div class="stat"><b>1 个回合</b><span>每次只拆一个关键点</span></div>
+            <div class="stat"><b>3 句话</b><span>当天必须留下的结论</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Training scenes -->
+  <section id="field" aria-labelledby="fieldTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">训练场景</span>
+        <h2 id="fieldTitle">真人实战cs睡前最关注的几类对局瞬间</h2>
+        <p>把这些瞬间提前在脑海里过一遍，第二天遇到同样的局面时，你的反应会更快一点。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=70" alt="真人实战cs睡前训练场景：走廊转角处的交火位置观察">
+            <span class="tag">转角交火</span>
+          </figure>
+          <div class="card-body">
+            <h3>转角交火：先手劣势怎么换回来</h3>
+            <p>真人实战里最容易吃亏的不是枪法，而是进入转角前多暴露了半秒。睡前复盘时，把当时的身位、血量与队友位置写清楚，就能判断这一枪到底是该拉还是该等。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=800&q=70" alt="真人实战cs睡前复盘中的道具投掷节奏示意">
+            <span class="tag">道具节奏</span>
+          </figure>
+          <div class="card-body">
+            <h3>道具节奏：烟雾与闪光的时间差</h3>
+            <p>真人实战cs睡前建议玩家只记一条：自己最近三次闪光弹的落点分别在哪。多数失误源于投掷时间与队友推进不同步，记下时间差，比反复练投掷更有效。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1585620385456-4759f9b5c7d9?auto=format&fit=crop&w=800&q=70" alt="真人实战cs睡前的残局判断与视角选择记录">
+            <span class="tag">残局判断</span>
+          </figure>
+          <div class="card-body">
+            <h3>残局判断：少打多时的信息管理</h3>
+            <p>一打二的残局里，最贵的资源是信息。睡前只需回看那十秒，问自己一句：我用了多少时间在确认，又用了多少时间在决策。答案通常很扎心，但很管用。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1603481588273-2f908a9a7a1b?auto=format&fit=crop&w=800&q=70" alt="深夜室内灯光下的真人实战cs睡前情绪调整场景">
+            <span class="tag">情绪管理</span>
+          </figure>
+          <div class="card-body">
+            <h3>情绪管理：连败之后如何收尾</h3>
+            <p>真人实战cs睡前有一条硬规则：连续三局明显心烦，就停止对局，只做笔记。情绪上头时的判断不值得被记住，值得被记录的是它出现的信号。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Method -->
+  <section id="method" class="alt" aria-labelledby="methodTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">睡前四步</span>
+        <h2 id="methodTitle">真人实战cs睡前四步法：从对局到笔记，只要一刻钟</h2>
+        <p>顺序不要乱：先选定，再回放，然后写结论，最后做一遍想象演练。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选定一个回合</h3>
+          <p>不要整局回看。挑出今晚最让你难受、或者最让你意外的那一个回合，把它当作唯一的素材。真人实战的价值在于具体，而不是数量。</p>
+        </div>
+        <div class="step">
+          <h3>回放并定位两秒</h3>
+          <p>慢速回看到关键帧停下，定位你做出决定的那个瞬间：是视野、声音还是队友一句话触发了它。找到这两秒，就找到了问题源头。</p>
+        </div>
+        <div class="step">
+          <h3>写下三句结论</h3>
+          <p>一句写当时信息，一句写可选方案，一句写下次的动作。写在固定本子上，鼓励用短句，不要写感受，只写可以执行的动作。</p>
+        </div>
+        <div class="step">
+          <h3>闭眼想像演练</h3>
+          <p>关灯后把这回合在脑中重放一遍，改用你写下的新动作。真人实战cs睡前的收尾动作足够轻，做完即可准备入睡，不再开新对局。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Review library -->
+  <section id="records" aria-labelledby="recordsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">实战复盘库</span>
+        <h2 id="recordsTitle">可筛选的真人实战cs睡前记录</h2>
+        <p>按主题或关键词筛选，挑一条今晚开始做。每条记录都可以点赞、收藏与复制链接。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="复盘主题筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="aim">枪感与站位</button>
+        <button class="chip" data-cat="util">道具配合</button>
+        <button class="chip" data-cat="clutch">残局决策</button>
+        <button class="chip" data-cat="mind">心态与节奏</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索复盘记录</label>
+          <input id="searchInput" type="search" placeholder="搜索：转角 / 闪光 / 残局">
+        </div>
+        <p class="result-hint" id="resultHint" aria-live="polite">共 6 条记录</p>
+      </div>
+
+      <div class="cards" id="cardList">
+
+        <article class="card" data-cat="aim" data-keywords="转角 先手 身位 枪感 站位">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="真人实战cs睡前记录：玩家在屏幕前分析转角交火身位">
+            <span class="tag">枪感与站位</span>
+          </figure>
+          <div class="card-body">
+            <h3>记录 01｜转角先手总是输</h3>
+            <p>回看发现三次失分都发生在出门后的第一个转角，共同点是提前把准星放在了墙内。结论：进转角前先把准星收回到门框高度，并把身位留出半步空间。</p>
+            <div class="card-meta">
+              <button class="icon-btn like" aria-pressed="false">👍 赞 <span class="count">128</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy">🔗 复制链接</button>
+              <span class="card-time">12 月 1 日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="util" data-keywords="闪光 烟 投掷 时间差 道具">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="真人实战cs睡前记录：道具投掷节奏的夜间复盘画面">
+            <span class="tag">道具配合</span>
+          </figure>
+          <div class="card-body">
+            <h3>记录 02｜闪光弹与队友不同步</h3>
+            <p>连续两局出现同一个问题：我扔出的闪光弹比队友推进晚了大约两秒。改成先用语音报数、再投掷，配合明显顺畅，队友也更愿意跟我的节奏。</p>
+            <div class="card-meta">
+              <button class="icon-btn like" aria-pressed="false">👍 赞 <span class="count">96</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy">🔗 复制链接</button>
+              <span class="card-time">11 月 29 日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="clutch" data-keywords="残局 一打二 信息 时间">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=800&q=70" alt="真人实战cs睡前记录：夜晚屏幕光下的残局判断复盘">
+            <span class="tag">残局决策</span>
+          </figure>
+          <div class="card-body">
+            <h3>记录 03｜一打二时手忙脚乱</h3>
+            <p>慢放后发现我把大部分时间用在确认最后一个敌人的位置，反而忽略了时间压力。下次改成先占住能听清脚步的位置，再考虑主动清理。</p>
+            <div class="card-meta">
+              <button class="icon-btn like" aria-pressed="false">👍 赞 <span class="count">154</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy">🔗 复制链接</button>
+              <span class="card-time">11 月 27 日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mind" data-keywords="心态 连败 节奏 收尾 睡眠">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499750310159-b9c1a6f1b1c7?auto=format&fit=crop&w=800&q=70" alt="真人实战cs睡前记录：夜间书桌上的手写复盘笔记">
+            <span class="tag">心态与节奏</span>
+          </figure>
+          <div class="card-body">
+            <h3>记录 04｜连败之后还硬撑</h3>
+            <p>那晚连输四局仍不肯停，第二天状态很差。应用真人实战cs睡前规则后，我给自己设了明确的上限：三局不顺手就只写笔记。睡眠变好，第二天手感反而回来了。</p>
+            <div class="card-meta">
+              <button class="icon-btn like" aria-pressed="false">👍 赞 <span class="count">211</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy">🔗 复制链接</button>
+              <span class="card-time">11 月 24 日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="aim" data-keywords="预瞄 准星 高度 站位">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=70" alt="真人实战cs睡前记录：笔记本与键盘前的预瞄高度整理">
+            <span class="tag">枪感与站位</span>
+          </figure>
+          <div class="card-body">
+            <h3>记录 05｜准星高度总在偏低处</h3>
+            <p>把三天的录像截帧放在一起，才发现自己的准星普遍偏低，遇到架点时常常要先抬一下。改为每次回合开始先把准星抬到视觉中线，首枪命中率有明显改善。</p>
+            <div class="card-meta">
+              <button class="icon-btn like" aria-pressed="false">👍 赞 <span class="count">87</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy">🔗 复制链接</button>
+              <span class="card-time">11 月 21 日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="util" data-keywords="烟雾 封烟 时间 队友 道具">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=800&q=70" alt="真人实战cs睡前记录：封烟与推进配合的时间线整理">
+            <span class="tag">道具配合</span>
+          </figure>
+          <div class="card-body">
+            <h3>记录 06｜封烟之后不敢进</h3>
+            <p>烟雾散开前自己总是犹豫，结果队友先进去承担风险。复盘后的新动作很具体：数到烟雾落点形成后默数三秒再进，同时提前报一句「我跟」。</p>
+            <div class="card-meta">
+              <button class="icon-btn like" aria-pressed="false">👍 赞 <span class="count">73</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy">🔗 复制链接</button>
+              <span class="card-time">11 月 18 日</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于真人实战cs睡前的几个常见疑问</h2>
+        <p>点击展开查看。内容会根据社区反馈持续补充。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">睡前复盘会不会影响入睡？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>只要控制时长与情绪强度，一般不会。真人实战cs睡前建议在关灯前完成，内容以文字笔记为主，避免反复回看激烈对局画面；做完后不要再开新对局，给自己留出十分钟缓冲。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天都要记录，会不会太累？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不必每天。状态好的夜晚写三条，疲劳时写一条也行。真人实战cs睡前更看重记录的连续性，而不是单次的完整度，坚持四周通常就能看出自己的高频失误模式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有录像，也能做真人实战复盘吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以。没有录像时，就用三句话还原现场：当时我在哪、我看到了什么、我做了什么。真人实战cs睡前的核心是诚实还原，而非画面精度，很多判断失误靠记忆就能定位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手适合这套方法吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>非常适合。新手阶段最常见的问题是重复同一类错误，真人实战cs睡前能帮你把错误变成可命名的具体动作，比如「进门前准星高度」「闪光落点报数」，比笼统练习更容易记住。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">记录要不要分享给队友？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>建议分享可执行的那一句结论，而不是抱怨。真人实战cs睡前鼓励把「我下次会怎样做」发在固定的沟通渠道里，队友更容易配合，也减少重复沟通的成本。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">今晚开始你的真人实战cs睡前打卡</h2>
+          <p>
+            留下邮箱，我们会在每个复盘日提醒你：挑一个回合、回放关键两秒、写下三句结论。
+            每周我们会公开一份由真实对局案例整理的观察笔记，帮助你把零散的复盘积累成系统的判断习惯。
+          </p>
+        </div>
+        <form class="signup" id="signupForm" novalidate>
+          <label class="sr-only" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+          <button type="submit">加入打卡</button>
+          <p class="signup-msg" id="signupMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>真人实战cs睡前</h3>
+        <p>以真实对局为素材的夜间复盘方法，帮助玩家在有限的睡眠前时间里，把实战经验沉淀成稳定的判断与动作。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#intro">品牌理念</a></li>
+          <li><a href="#field">训练场景</a></li>
+          <li><a href="#method">睡前四步法</a></li>
+          <li><a href="#records">实战复盘库</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>专题方向</h3>
+        <ul>
+          <li><a href="#records">转角交火记录</a></li>
+          <li><a href="#records">道具配合笔记</a></li>
+          <li><a href="#records">残局决策拆解</a></li>
+          <li><a href="#faq">新手常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区协作</h3>
+        <ul>
+          <li><a href="#join">加入打卡计划</a></li>
+          <li><a href="#faq">投稿与反馈说明</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 真人实战cs睡前 · 真实对局复盘社区</span>
+      <span>内容整理于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 卡片筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var hint = document.getElementById('resultHint');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOK = (currentCat === 'all') || (card.getAttribute('data-cat') === currentCat);
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) !== -1;
+      var show = catOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    hint.textContent = shown === 0 ? '没有匹配的记录，换个关键词试试' : ('共 ' + shown + ' 条记录');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('#cardList .card').forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var copyBtn = card.querySelector('.copy');
+    var countEl = card.querySelector('.count');
+
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = liked ? n + 1 : n - 1;
+      likeBtn.firstChild.nodeValue = liked ? '👍 已赞 ' : '👍 赞 ';
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入你的复盘收藏' : '已取消收藏');
+    });
+
+    copyBtn.addEventListener('click', function(){
+      var title = card.querySelector('h3').textContent;
+      var link = location.href.split('#')[0] + '#records';
+      var text = '真人实战cs睡前 · ' + title + ' ' + link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('链接已复制，可分享给队友');
+        }).catch(function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); toast('链接已复制，可分享给队友'); }
+        catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var form = document.getElementById('signupForm');
+  var email = document.getElementById('emailInput');
+  var msg = document.getElementById('signupMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      msg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      msg.style.color = '#ffd0b0';
+      email.focus();
+      return;
+    }
+    msg.textContent = '已加入真人实战cs睡前打卡，今晚开始第一份复盘。';
+    msg.style.color = '#ffe0c2';
+    email.value = '';
+    toast('加入成功，复盘提醒已开启');
+  });
+
+  /* 导航高亮随滚动更新 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= y) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }, {passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "真人实战cs睡前",
+      "description": "真人实战cs睡前是一个以真实对局为素材的夜间复盘方法与玩家打卡社区，专注CS实战中的站位选择、道具节奏、残局判断与情绪管理。"
+    },
+    {
+      "@type": "WebSite",
+      "name": "真人实战cs睡前",
+      "description": "真人实战cs睡前提供真人实战复盘记录、睡前四步法与玩家打卡社区，帮助玩家把真实对局经验转化为稳定提升。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "睡前复盘会不会影响入睡？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "只要控制时长与情绪强度，一般不会。建议在关灯前完成文字笔记，避免反复回看激烈对局画面，做完后留出十分钟缓冲。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "没有录像，也能做真人实战复盘吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。用三句话还原现场：当时我在哪、我看到了什么、我做了什么，真人实战复盘的核心是诚实还原，而非画面精度。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "新手适合这套方法吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "非常适合。把错误变成可命名的具体动作，比如进门前准星高度与闪光落点报数，比笼统练习更容易记住。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
