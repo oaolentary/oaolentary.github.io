@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星空国际无限传媒瞳夕_瞳夕艺术影像与星象摄影_星光故事定制_影像内容</title>
+<meta name="description" content="星空国际无限传媒瞳夕专注星象主题影像创作、瞳夕艺术摄影与星光故事定制，提供城市星空拍摄、影像叙事培训与品牌视觉服务，让每一次仰望都有温度。">
+<meta name="keywords" content="星空国际无限传媒瞳夕,瞳夕,星象摄影,星空影像,艺术摄影,影像叙事">
+<link rel="canonical" href="https://www.xingkongtongxi.example/">
+<meta property="og:title" content="星空国际无限传媒瞳夕_瞳夕艺术影像与星象摄影_星光故事定制_影像内容">
+<meta property="og:description" content="星空国际无限传媒瞳夕专注星象主题影像创作、瞳夕艺术摄影与星光故事定制，提供城市星空拍摄、影像叙事培训与品牌视觉服务。">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --ink:#101a2b;
+  --ink-2:#22304a;
+  --paper:#f2f5fb;
+  --paper-2:#e6ecf8;
+  --brand:#3356d1;
+  --brand-2:#6f8cff;
+  --accent:#f0a63f;
+  --muted:#5c6b86;
+  --line:rgba(16,26,43,.12);
+  --radius:16px;
+  --shadow:0 12px 32px rgba(16,26,43,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,2.6vw,2.1rem);letter-spacing:.01em}
+h3{font-size:clamp(1.08rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brand);border:1px solid rgba(51,86,209,.35);padding:.28em .8em;border-radius:999px;
+  background:rgba(51,86,209,.06);margin-bottom:1rem;
+}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:12px;top:12px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(242,245,251,.86);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.02rem;letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,#13214a 0%,#3356d1 55%,#8ea4ff 100%);
+  display:grid;place-items:center;color:#fff;font-size:.86rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(51,86,209,.35);
+}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;gap:4px;justify-content:center;
+  width:44px;height:40px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;
+}
+.nav-toggle span{display:block;height:2px;width:20px;margin:0 auto;background:var(--ink);transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.site-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.35rem}
+.site-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:.2s;
+}
+.site-nav a:hover{background:rgba(51,86,209,.09);color:var(--brand)}
+.site-nav a.is-active{background:var(--brand);color:#fff}
+.header-cta{
+  border:0;border-radius:10px;padding:.62rem 1.05rem;font-size:.92rem;font-weight:700;
+  background:var(--ink);color:#fff;cursor:pointer;transition:.2s;
+}
+.header-cta:hover{background:var(--brand);transform:translateY(-1px)}
+.nav-collapse{display:none}
+@media (max-width:900px){
+  .nav-collapse{
+    display:block;width:100%;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .nav-collapse.open{max-height:420px}
+  .site-nav ul{flex-direction:column;gap:0;padding:.4rem 0 .8rem}
+  .site-nav a{padding:.72rem .5rem;border-bottom:1px solid var(--line);border-radius:0}
+  .header-cta{display:none}
+  .header-inner.flex-row{flex-wrap:wrap}
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:inline-flex;order:2}
+  .logo{order:1}
+}
+@media (min-width:901px){
+  .nav-toggle{display:none}
+  .nav-collapse{display:block}
+  .header-inner{flex-wrap:nowrap}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 620px at 78% -10%,#3a55c4 0%,#152а44 0%),linear-gradient(160deg,#0e1a33 0%,#1b2b53 46%,#3356d1 100%);
+  background-color:#0e1a33;
+  color:#eef2ff;
+  padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.2rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(1.5px 1.5px at 12% 22%,rgba(255,255,255,.9) 50%,transparent 51%),
+    radial-gradient(1.4px 1.4px at 32% 12%,rgba(255,255,255,.75) 50%,transparent 51%),
+    radial-gradient(1.6px 1.6px at 55% 30%,rgba(255,255,255,.7) 50%,transparent 51%),
+    radial-gradient(1.3px 1.3px at 72% 14%,rgba(255,255,255,.85) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 88% 34%,rgba(255,255,255,.65) 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 44% 6%,rgba(255,255,255,.6) 50%,transparent 51%);
+  opacity:.85;
+}
+.hero-grid{position:relative;z-index:2;display:grid;gap:clamp(1.6rem,4vw,3rem);grid-template-columns:1fr}
+@media (min-width:960px){.hero-grid{grid-template-columns:1.08fr .92fr;align-items:center}}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3.1rem);font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd489}
+.hero-lead{font-size:clamp(1rem,1.4vw,1.12rem);color:#cdd8f5;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:12px;padding:.78rem 1.4rem;
+  font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:linear-gradient(135deg,#f0a63f,#ffca74);color:#241503}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(240,166,63,.4)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eef2ff;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.2rem;border-top:1px solid rgba(255,255,255,.18);padding-top:1.2rem}
+.hero-stats strong{display:block;font-size:clamp(1.2rem,2.4vw,1.65rem);color:#fff}
+.hero-stats span{font-size:.82rem;color:#a9b8de}
+.hero-card{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.18);
+  background:rgba(255,255,255,.07);box-shadow:0 26px 60px rgba(0,0,0,.36);
+  backdrop-filter:blur(4px);
+}
+.hero-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{
+  padding:.9rem 1.1rem;font-size:.86rem;color:#cfdaf6;background:rgba(8,14,28,.5);
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5.5vw,4.4rem) 0}
+.section-head{max-width:66ch;margin-bottom:2rem}
+.section-head p{color:var(--muted);margin-bottom:0}
+.bg-white{background:#fff}
+.bg-paper{background:var(--paper)}
+.bg-deep{background:#0f1b33;color:#e8eefc}
+.bg-deep .section-head p{color:#a9b8de}
+.bg-deep .eyebrow{color:#ffd489;border-color:rgba(255,212,137,.4);background:rgba(255,212,137,.08)}
+
+/* cards */
+.grid{display:grid;gap:1.25rem}
+.grid-3{grid-template-columns:1fr}
+.grid-2{grid-template-columns:1fr}
+@media (min-width:680px){.grid-3{grid-template-columns:repeat(2,1fr)}.grid-2{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(51,86,209,.4)}
+.card-media{position:relative;overflow:hidden;background:#dde4f5}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(15,27,51,.82);color:#ffd489;
+  font-size:.74rem;letter-spacing:.08em;padding:.22rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{color:var(--muted);font-size:.94rem;margin:0}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:#7887a3;margin-top:auto;padding-top:.6rem}
+.card-actions{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.chip-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:.2s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.chip-btn:hover{border-color:var(--brand);color:var(--brand);background:rgba(51,86,209,.06)}
+.chip-btn.liked{background:#ffeef2;border-color:#e0607e;color:#c02a51}
+.chip-btn.saved{background:#eef3ff;border-color:var(--brand);color:var(--brand)}
+.chip-btn[aria-pressed="true"]{font-weight:700}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(51,86,209,.18)}
+.search-box .icon{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.95rem}
+.filter-chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.45rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.empty-hint{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:14px;color:var(--muted);
+  text-align:center;background:#fff;
+}
+.empty-hint.show{display:block}
+
+/* about split */
+.split{display:grid;gap:2rem;grid-template-columns:1fr;align-items:center}
+@media (min-width:880px){.split{grid-template-columns:1fr 1fr}}
+.split-media img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.fact-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.fact-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.96rem;color:var(--ink-2)}
+.fact-list b{color:var(--brand)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);margin-top:.6rem;flex:0 0 auto}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.timeline li{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:14px;
+  padding:1.05rem 1.2rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;
+}
+.timeline .year{font-weight:800;color:#ffd489;font-size:.95rem;letter-spacing:.04em}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline p{margin:0;color:#a9b8de;font-size:.92rem}
+
+/* faq */
+.faq{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem .2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .mark{transition:transform .25s;color:var(--brand);flex:0 0 auto}
+.faq-q[aria-expanded="true"] .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a.open{max-height:320px}
+.faq-a p{padding:0 .2rem 1.1rem;color:var(--muted);margin:0;font-size:.95rem}
+
+/* CTA band */
+.cta-band{
+  border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  background:linear-gradient(135deg,#1a2a52,#3356d1);
+  color:#fff;display:grid;gap:1.4rem;align-items:center;
+}
+@media (min-width:820px){.cta-band{grid-template-columns:1.4fr auto}}
+.cta-band h2{margin-bottom:.4rem}
+.cta-band p{color:#cdd8f5;margin:0;max-width:56ch}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.75rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:var(--shadow);
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(10,18,34,.62);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:560px;width:100%;padding:1.6rem;box-shadow:var(--shadow);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal .close{
+  float:right;border:0;background:var(--paper-2);width:34px;height:34px;border-radius:50%;cursor:pointer;
+  font-size:1.05rem;color:var(--ink-2);
+}
+.field{display:grid;gap:.35rem;margin:.8rem 0}
+.field label{font-size:.86rem;font-weight:700;color:var(--ink-2)}
+.field input,.field textarea,.field select{
+  border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-size:.94rem;font-family:inherit;
+}
+.field textarea{min-height:96px;resize:vertical}
+.form-note{font-size:.8rem;color:var(--muted)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--ink);color:#fff;font-size:1.1rem;cursor:pointer;z-index:70;
+  opacity:0;pointer-events:none;transition:.25s;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand)}
+
+/* footer */
+.site-footer{background:#0c1526;color:#a9b8de;padding:clamp(2rem,4vw,3rem) 0 1.4rem;font-size:.92rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+@media (min-width:760px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a:hover{color:#ffd489}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="星空国际无限传媒瞳夕 首页">
+      <span class="logo-mark" aria-hidden="true">瞳夕</span>
+      <span>星空国际无限传媒瞳夕</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navCollapse" aria-label="展开或收起导航">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-collapse" id="navCollapse">
+      <nav class="site-nav" aria-label="页内导航">
+        <ul>
+          <li><a href="#vision">品牌理念</a></li>
+          <li><a href="#works">瞳夕作品</a></li>
+          <li><a href="#services">影像服务</a></li>
+          <li><a href="#story">星象故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+        </ul>
+      </nav>
+    </div>
+    <button class="header-cta" data-open-modal="consult">预约拍摄档期</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Starfield · Visual Studio</span>
+        <h1>星空国际无限传媒瞳夕<br><em>让每一次仰望都有温度</em></h1>
+        <p class="hero-lead">星空国际无限传媒瞳夕是一支以星象与人像叙事为核心的影像团队。我们把夜空、城市灯光与真实情绪放进同一帧画面，用可被反复观看的方式，记录人与星光的相遇。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览瞳夕作品集</a>
+          <button class="btn btn-ghost" data-open-modal="consult">提交拍摄需求</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1480+</strong><span>出片场次</span></div>
+          <div><strong>26</strong><span>合作城市</span></div>
+          <div><strong>4.9</strong><span>客户评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/tongxi-starfield/1200/900" alt="星空国际无限传媒瞳夕在城市天台下拍摄的星象人像，人物剪影与银河同框" loading="eager">
+        <figcaption>瞳夕 · 夜间星象人像现场，摄于城市天台观景平台</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="bg-white" id="vision">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Philosophy</span>
+        <h2>星空国际无限传媒瞳夕：把星象语言转译成影像叙事</h2>
+        <p>星象并不只是天文概念，它更像一套关于时间、距离与情绪的语言。瞳夕成立以来，始终围绕这套语言做影像创作：从城市夜空的光污染中寻找可用的星点，从人物眼神里寻找与星光对应的情绪，再让二者在画面里彼此解释。</p>
+      </div>
+      <div class="split">
+        <div class="split-media">
+          <img src="https://picsum.photos/seed/tongxi-studio/1000/800" alt="星空国际无限传媒瞳夕摄影棚内景，摄影师正在调整星象投影灯与人物站位" loading="lazy">
+        </div>
+        <div>
+          <h3>我们坚持的三件事</h3>
+          <ul class="fact-list">
+            <li><span class="dot" aria-hidden="true"></span><span><b>真实优先：</b>瞳夕不接受与拍摄对象无关的脚本，每一组星象构图都来自现场观察与本人讲述。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>可复看：</b>成片要能在半年后被再次翻出而不显过时，因此我们更看重情绪层次而非滤镜强度。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>可持续：</b>外拍路线避开生态敏感区，棚拍使用可循环布景，让星象摄影不必以破坏场景为代价。</span></li>
+          </ul>
+          <p style="margin-top:1.2rem;color:var(--muted)">团队由摄影师、星象顾问、后期调色师与叙事编辑组成。星象顾问确认拍摄窗口与天体位置，叙事编辑把当天的对话整理成文字线索，最后交由调色师统一整体影调。这样的流程让星空国际无限传媒瞳夕的作品在风格上保持一致，也让每位委托人的故事有独立的重心。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-paper" id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2>瞳夕作品集与星象影像档案</h2>
+        <p>以下为星空国际无限传媒瞳夕近两年的公开作品片段，涵盖城市星空、星象人像、品牌视觉与纪录短片四类。可直接按分类筛选，或在搜索框输入关键词查找具体场景。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="icon" aria-hidden="true">⌕</span>
+          <label class="visually-hidden" for="workSearch">搜索瞳夕作品</label>
+          <input id="workSearch" type="search" placeholder="搜索作品：城市星空、星象人像、纪录短片…" autocomplete="off">
+        </div>
+        <div class="filter-chips" role="group" aria-label="按类型筛选作品">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="city" aria-pressed="false">城市星空</button>
+          <button class="chip" data-filter="portrait" aria-pressed="false">星象人像</button>
+          <button class="chip" data-filter="brand" aria-pressed="false">品牌视觉</button>
+          <button class="chip" data-filter="film" aria-pressed="false">纪录短片</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-type="city" data-keywords="城市星空 天台 光污染 星轨 夜景">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tongxi-city/900/560" alt="瞳夕城市星空作品，高楼天台上方清晰可见的猎户座与城市灯火" loading="lazy">
+            <span class="card-tag">城市星空</span>
+          </div>
+          <div class="card-body">
+            <h3>《光污染中的猎户座》</h3>
+            <p>在市中心天台完成的一组城市星空作品。瞳夕用十秒长曝与手动堆栈压住楼体高光，让星点从灯海里浮出来。</p>
+            <div class="card-meta"><span>夜景组</span><span>·</span><span>2026 春季</span></div>
+            <div class="card-actions">
+              <button class="chip-btn" data-like aria-pressed="false">♡ 喜欢 <span data-count>128</span></button>
+              <button class="chip-btn" data-save aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="portrait" data-keywords="星象人像 瞳夕 情绪 逆光 星幕">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tongxi-portrait/900/560" alt="瞳夕星象人像作品，人物站在星幕投影前侧身回望，面部有暖色轮廓光" loading="lazy">
+            <span class="card-tag">星象人像</span>
+          </div>
+          <div class="card-body">
+            <h3>《星幕下的回望》</h3>
+            <p>以手绘星幕为背景的人像系列。瞳夕只在人物开口讲述时按下快门，画面里保留了大量未被摆布的姿态。</p>
+            <div class="card-meta"><span>人像组</span><span>·</span><span>2026 夏季</span></div>
+            <div class="card-actions">
+              <button class="chip-btn" data-like aria-pressed="false">♡ 喜欢 <span data-count>246</span></button>
+              <button class="chip-btn" data-save aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="brand" data-keywords="品牌视觉 星象 灯光 发布会 主视觉">
+          <div class="card-media" data-picsum="https://picsum.photos/seed/tongxi-brand/900/560">
+            <img src="https://picsum.photos/seed/tongxi-brand/900/560" alt="星空国际无限传媒瞳夕为户外品牌拍摄的星象主视觉，帐篷与星河构成对角线构图" loading="lazy">
+            <span class="card-tag">品牌视觉</span>
+          </div>
+          <div class="card-body">
+            <h3>《野营者的星图》</h3>
+            <p>为户外生活方式品牌制作的年度主视觉。瞳夕把星图指南针与营地灯结合，形成可延展的系列视觉系统。</p>
+            <div class="card-meta"><span>商业组</span><span>·</span><span>2025 冬季</span></div>
+            <div class="card-actions">
+              <button class="chip-btn" data-like aria-pressed="false">♡ 喜欢 <span data-count>173</span></button>
+              <button class="chip-btn" data-save aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="film" data-keywords="纪录短片 星空 观星 家庭 故事">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tongxi-film/900/560" alt="瞳夕纪录短片镜头，父亲与孩子在郊外草地上仰望星空，画面有柔和的星光光晕" loading="lazy">
+            <span class="card-tag">纪录短片</span>
+          </div>
+          <div class="card-body">
+            <h3>《带女儿看一次银河》</h3>
+            <p>一支八分钟的纪录短片，记录一个家庭驱车三百公里寻找暗夜的过程。瞳夕采用了极低照度拍摄与自然收音。</p>
+            <div class="card-meta"><span>短片组</span><span>·</span><span>2026 秋季</span></div>
+            <div class="card-actions">
+              <button class="chip-btn" data-like aria-pressed="false">♡ 喜欢 <span data-count>391</span></button>
+              <button class="chip-btn" data-save aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="city" data-keywords="星轨 海岸 长曝 城市边缘">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tongxi-trail/900/560" alt="瞳夕拍摄的海岸星轨，画面中圆心星轨与灯塔光带同时出现" loading="lazy">
+            <span class="card-tag">城市星空</span>
+          </div>
+          <div class="card-body">
+            <h3>《灯塔与星轨》</h3>
+            <p>海岸线长曝系列。瞳夕在潮位最低的两小时里完成拍摄，让灯塔光束成为画面的第二条引导线。</p>
+            <div class="card-meta"><span>夜景组</span><span>·</span><span>2025 夏季</span></div>
+            <div class="card-actions">
+              <button class="chip-btn" data-like aria-pressed="false">♡ 喜欢 <span data-count>204</span></button>
+              <button class="chip-btn" data-save aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="portrait" data-keywords="星象人像 情侣 婚礼 星空 银河">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tongxi-couple/900/560" alt="瞳夕星象人像作品，一对情侣在银河下并肩而立，轮廓被星光照亮" loading="lazy">
+            <span class="card-tag">星象人像</span>
+          </div>
+          <div class="card-body">
+            <h3>《同一条银河下》</h3>
+            <p>为婚礼委托制作的星象人像组照。瞳夕用双机位同时记录情绪与星象，保证两种信息都不被牺牲。</p>
+            <div class="card-meta"><span>人像组</span><span>·</span><span>2026 春季</span></div>
+            <div class="card-actions">
+              <button class="chip-btn" data-like aria-pressed="false">♡ 喜欢 <span data-count>312</span></button>
+              <button class="chip-btn" data-save aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到匹配的作品，试试“星空”“人像”“短片”等关键词。</p>
+    </div>
+  </section>
+
+  <section class="bg-white" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2>星空国际无限传媒瞳夕提供哪些影像服务</h2>
+        <p>无论是一次周末的城市观星拍摄，还是一套完整的品牌星象视觉，瞳夕都会先确认目标，再决定用多长的时间、多轻的设备去完成它。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card" style="padding:1.3rem">
+          <h3>星象人像定制</h3>
+          <p>面向个人、家庭与情侣的星象人像。包含前期沟通、场景勘察、夜间拍摄与精修成片，约 40 张交付。瞳夕会在拍摄前提供一份星象时间表，标注当晚可见的主要天体。</p>
+        </div>
+        <div class="card" style="padding:1.3rem">
+          <h3>城市星空外拍</h3>
+          <p>为无法远行的拍摄对象设计城市内的星空方案。瞳夕会评估天台、江边、绿地等点位的视宁度与光害方向，尽量在通勤可及范围内完成拍摄。</p>
+        </div>
+        <div class="card" style="padding:1.3rem">
+          <h3>品牌星象视觉</h3>
+          <p>为户外、生活方式、文化机构等品牌制作年度主视觉与系列物料。星空国际无限传媒瞳夕提供从概念、星象顾问到成片输出的完整链路。</p>
+        </div>
+        <div class="card" style="padding:1.3rem">
+          <h3>纪录短片摄制</h3>
+          <p>以真实人物为线索的低照度纪录短片，适合观星社群、文旅项目与公益组织。瞳夕负责脚本梳理、现场拍摄与后期调色声音。</p>
+        </div>
+        <div class="card" style="padding:1.3rem">
+          <h3>影像叙事工作坊</h3>
+          <p>面向摄影爱好者的小班课程，讲解夜间曝光判断、星象构图与叙事剪辑。每期不超过十二人，含一次实地夜拍与一次作品讲评。</p>
+        </div>
+        <div class="card" style="padding:1.3rem">
+          <h3>星象内容顾问</h3>
+          <p>为团队提供星象题材的内容策划与拍摄指导，包括视觉方向、天体窗口期判断与物料一致性检查。适合长期合作的品牌与媒体。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-deep" id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2>瞳夕与星空国际无限传媒的成长节点</h2>
+        <p>从一台二手相机与一张手绘星图开始，到形成稳定的拍摄流程与创作团队，瞳夕的每一步都由具体的委托推动。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="year">2021</span>
+          <div>
+            <h3>成立瞳夕影像小组</h3>
+            <p>三位成员在沿海城市完成第一次夜间外拍，用一台入门机身拍下处女座的初冬窗口期，这也是星空国际无限传媒瞳夕最早的作品。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2022</span>
+          <div>
+            <h3>建立星象顾问协作机制</h3>
+            <p>引入独立星象顾问，为每次拍摄核算天体位置与月光干扰。瞳夕的夜景成片率从此显著提升，也形成了稳定的时间表工作法。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2024</span>
+          <div>
+            <h3>推出城市星空拍摄体系</h3>
+            <p>针对长期生活在城市的拍摄对象，瞳夕整理出十八条可通勤抵达的夜间机位，并在每个机位标注光害方向与安全提示。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2025</span>
+          <div>
+            <h3>完成首批品牌星象视觉项目</h3>
+            <p>为户外与生活方式品牌交付年度主视觉，星空国际无限传媒瞳夕的影像开始进入线下物料与线上传播两个场景。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <div>
+            <h3>上线瞳夕影像档案与工作坊</h3>
+            <p>公开近两年作品档案，同时启动影像叙事工作坊。截至当前，已完成的拍摄场次超过一千四百场，覆盖二十六个城市。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="bg-paper" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于瞳夕星象摄影的常见问答</h2>
+        <p>以下是委托方最常询问的几个问题，涉及天气、设备、档期与交付。若仍有疑问，可通过下方表单直接联系星空国际无限传媒瞳夕。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">阴天或雨天会影响拍摄吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会，但不必改期太频繁。瞳夕在拍摄前七十二小时给出天气评估，若云量超过七成，会优先调整为棚内星幕人像，或在委托周期内顺延至下一个观星窗口。所有改期以双方确认的时间表为准，不额外收取费用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">需要自己准备专业设备吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。星空国际无限传媒瞳夕提供机身、镜头、稳固器材与照明设备，拍摄对象只需按提示穿着。若你有想使用的自有相机，也可以在前期沟通时提出，我们会判断它是否适合当晚的拍摄条件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片交付周期与授权范围如何？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>人像与城市星空类通常为十五个工作日，品牌与短片项目按工作量另行约定。交付包含精修成片与原始素材备份；知识产权中的作品展示权默认保留，如需完整独占授权可在合同中约定并调整费用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">夜间外拍的安全如何保障？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>瞳夕的每一个夜间机位都经过实地勘察，并标注照明、信号与撤离路线。拍摄两人以上同行，携带头灯与急救包，不进入无照明的未开放区域。涉及海岸或高地时，会提前确认潮位与风力。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以只购买部分服务吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。瞳夕的服务项相互独立，你可以只约一次星象人像，也可以只做品牌主视觉或只参加工作坊。若需要跨项目长期协作，影像内容顾问模式会更省心，也更利于视觉风格的一致性。</p></div>
+        </div>
+      </div>
+      <div style="margin-top:1.6rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="chip-btn" data-copy>复制本页链接</button>
+        <button class="chip-btn" data-share>分享给同行朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white" id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="color:#ffd489;border-color:rgba(255,212,137,.45);background:rgba(255,212,137,.1)">Contact</span>
+          <h2>和星空国际无限传媒瞳夕聊聊你的星光计划</h2>
+          <p>告诉我们你想拍的场景、时间与人数，瞳夕会在两个工作日内回复可执行的方案与档期建议。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem">
+          <button class="btn btn-primary" data-open-modal="consult">预约拍摄档期</button>
+          <button class="btn btn-ghost" data-open-modal="author">了解瞳夕主创</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>星空国际无限传媒瞳夕</h3>
+        <p>以星象为线索的影像创作团队，专注星象人像、城市星空、品牌视觉与纪录短片。瞳夕相信，能被反复观看的画面，才配得上一次认真仰望。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#vision">品牌理念</a></li>
+          <li><a href="#works">瞳夕作品</a></li>
+          <li><a href="#services">影像服务</a></li>
+          <li><a href="#story">成长节点</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注与联系</h3>
+        <ul>
+          <li>合作邮箱：studio@xingkongtongxi.example</li>
+          <li>工作时段：周一至周六 10:00–20:00</li>
+          <li>外拍窗口：按星象时间表发布</li>
+          <li><a href="#contact">发起一次咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星空国际无限传媒瞳夕 · 保留所有权利</span>
+      <span>星象摄影 · 星象人像 · 星光故事定制</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalBox">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"星空国际无限传媒瞳夕",
+  "alternateName":"瞳夕影像",
+  "description":"星空国际无限传媒瞳夕是以星象为线索的影像创作团队，提供星象人像、城市星空外拍、品牌星象视觉、纪录短片摄制与影像叙事工作坊。",
+  "url":"https://www.xingkongtongxi.example/",
+  "foundingDate":"2021",
+  "areaServed":"中国大陆",
+  "knowsAbout":["星象摄影","星象人像","城市星空","影像叙事","品牌视觉"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"studio",
+    "email":"studio@xingkongtongxi.example",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"星空国际无限传媒瞳夕",
+  "url":"https://www.xingkongtongxi.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xingkongtongxi.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var collapse=document.getElementById('navCollapse');
+  toggle.addEventListener('click',function(){
+    var open=collapse.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  collapse.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=900){
+      collapse.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function markActive(){
+    var y=window.scrollY+120,best=null;
+    sections.forEach(function(s){ if(s.offsetTop<=y) best=s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', best && a.getAttribute('href')==='#'+best.id);
+    });
+  }
+
+  /* 筛选 + 搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.filter-chips .chip'));
+  var search=document.getElementById('workSearch');
+  var empty=document.getElementById('emptyHint');
+  var currentType='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var typeOk=currentType==='all'||card.dataset.type===currentType;
+      var text=(card.textContent+' '+(card.dataset.keywords||'')).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var show=typeOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    empty.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      currentType=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=btn.querySelector('[data-count]');
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      n.textContent=parseInt(n.textContent,10)+(liked?1:-1);
+      btn.firstChild.nodeValue=liked?'♥ 已喜欢 ':'♡ 喜欢 ';
+      showToast(liked?'已为这组瞳夕作品点赞':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入瞳夕收藏夹':'已从收藏夹移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var a=q.nextElementSibling;
+      var open=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',open?'false':'true');
+      a.classList.toggle('open',!open);
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* 分享提示 */
+  document.querySelectorAll('[data-share]').forEach(function(b){
+    b.addEventListener('click',function(){
+      if(navigator.share){
+        navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+      }else{
+        showToast('已准备好分享：请复制本页链接发送给朋友');
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var backdrop=document.getElementById('modalBackdrop');
+  var content=document.getElementById('modalContent');
+  var lastFocus=null;
+
+  var forms={
+    consult:'<h3 id="modalTitle">预约瞳夕拍摄档期</h3>'+
+      '<p class="form-note">填写后我们会按星象时间表为你安排可行的拍摄窗口。</p>'+
+      '<div class="field"><label for="f-name">称呼</label><input id="f-name" placeholder="怎么称呼你"></div>'+
+      '<div class="field"><label for="f-scene">拍摄场景</label><select id="f-scene"><option>城市星空外拍</option><option>星象人像定制</option><option>品牌星象视觉</option><option>纪录短片摄制</option><option>影像叙事工作坊</option></select></div>'+
+      '<div class="field"><label for="f-date">希望时间</label><input id="f-date" type="date"></div>'+
+      '<div class="field"><label for="f-note">补充说明</label><textarea id="f-note" placeholder="人数、地点、想在画面里保留的情绪或信息"></textarea></div>'+
+      '<button class="btn btn-primary" id="submitConsult">提交预约需求</button>',
+    author:'<h3 id="modalTitle">瞳夕主创信息</h3>'+
+      '<p>瞳夕主创团队由四位核心成员与两位固定星象顾问组成，长期在夜间工作，习惯把拍摄计划建立在真实天体窗口之上。</p>'+
+      '<p><strong>视觉主理 · 沈亦</strong>：负责整体影调与夜间曝光判断，偏好低照度自然光，认为星点不必饱和。</p>'+
+      '<p><strong>叙事编辑 · 林稚</strong>：负责前期访谈与文字线索整理，把委托人的讲述转成拍摄时的动作提示。</p>'+
+      '<p><strong>星象顾问 · 周砚</strong>：核算天体位置、月光干扰与云量窗口，为每次外拍给出时间表。</p>'+
+      '<p><strong>后期调色 · 苏禾</strong>：统一星象与人物的色彩关系，保证同一系列在不同介质上观感一致。</p>'
+  };
+
+  function openModal(key){
+    if(!forms[key]) return;
+    lastFocus=document.activeElement;
+    content.innerHTML=forms[key];
+    backdrop.classList.add('show');
+    document.body.style.overflow='hidden';
+    var btn=document.getElementById('submitConsult');
+    if(btn){
+      btn.addEventListener('click',function(){
+        var name=document.getElementById('f-name').value.trim();
+        if(!name){showToast('请先填写称呼，方便我们联系你');return;}
+        closeModal();
+        showToast('预约需求已提交，瞳夕会在两个工作日内回复');
+      });
+    }
+    var first=content.querySelector('input,select,textarea,button');
+    if(first) first.focus();
+  }
+  function closeModal(){
+    backdrop.classList.remove('show');
+    document.body.style.overflow='';
+    if(lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll('[data-open-modal]').forEach(function(b){
+    b.addEventListener('click',function(){openModal(b.dataset.openModal);});
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  backdrop.addEventListener('click',function(e){ if(e.target===backdrop) closeModal(); });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&backdrop.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.addEventListener('scroll',function(){
+    markActive();
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  markActive();
+})();
+</script>
+</body>
+</html>
